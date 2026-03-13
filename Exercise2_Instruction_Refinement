@@ -1,0 +1,12 @@
+# Start with a vague request like: “Tell me about AI.”
+Artificial Intelligence (AI) is a field of computer science that focuses on creating machines that can perform tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, understanding language, and recognizing images. AI is used in many areas today, such as healthcare, finance, education, and transportation. It includes techniques like machine learning and robotics.
+
+# Refine it step by step into a clear instruction, e.g.,“Explain AI in simple terms for beginners.” “Summarize the main AI techniques in 5 bullet points.”
+Artificial Intelligence (AI) is when computers are designed to think and learn like humans. For example, when Netflix recommends movies or when Google Maps suggests the fastest route, AI is working behind the scenes. AI helps machines recognize faces, understand speech, and make decisions based on data.
+# Compare outputs and note differences.
+| Prompt Type            | Clarity Level | Output Style               | Predictability |
+|------------------------|--------------|----------------------------|----------------|
+| Vague                   | Low           | Broad & general             | Low            |
+| Audience-defined        | Medium         | Simplified & example-based   | Medium         |
+| Structured              | High           | Organized & concise          | High           |
+| Precise & constrained     | Very High      | Technical & controlled       | Very High       |

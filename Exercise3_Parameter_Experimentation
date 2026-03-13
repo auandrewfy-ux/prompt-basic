@@ -1,0 +1,41 @@
+# Parameter Experimentation
+
+**Prompt:** Mention one popular programming language, explain what it is used for, and give a simple example of a project you could make with it
+
+## Use the same prompt with temperature = 0.2 and then with temperature = 0.9
+
+### Prompt at 0.2 tempature
+
+Python is a popular programming language used for web development, data analysis, automation and artificial intelligence. A simple project you could make with Python is a basic calculator application that performs addition, subtraction, multiplication, and division
+
+### Prompt at 0.9 tempature
+
+Python is a widely-used programming language known for its simplicity and versatility. People use it for web development, data science, artificial intelligence, automation, and even creating games. For a fun project, you could build a small interactive quiz game that asks questions, keeps score, and gives feedback based on the player’s answers. With Python, you could even add a feature that pulls questions from the internet, making the game more dynamic and interesting
+
+## Repeat with different top-p values (e.g., 0.5 vs 1).
+
+### Prompt at 0.5 top-p
+
+Python is a popular programming language used for tasks like web development, data analysis, and automation. A simple project you could create with Python is a basic calculator that performs addition, subtraction, multiplication, and division
+
+### Prompt at 1 top-p
+
+Python is a versatile and widely-used programming language, popular for web development, data analysis, artificial intelligence, automation, and even creating small games. For a project, you could make a fun interactive quiz app that asks questions, tracks scores, and provides hints or explanations. If you want to be more adventurous, you could even connect it to a database or pull live questions from an online API, making the game dynamic and engaging.
+
+### Record how the style, randomness, and focus of responses change
+
+What I noticed when testing the parameters
+
+When I tried the same prompt with different temperature and top-p settings, I could see some clear differences in how the AI responded.
+
+**Temperature effects:**
+
+- **Low temp (0.2):** The AI gave me short, straight-to-the-point answers. It stuck to the most common and predictable responses, almost like it was playing it safe.
+- **High temp (0.9):** The AI got more creative and chatty. It added extra examples, used more varied language, and felt more like it was exploring different ways to answer.
+
+**Top-p effects:**
+
+- **Low top-p (0.5):** The AI stayed focused on the most likely words and phrases. Very controlled and predictable.
+- **High top-p (1.0):** The AI mixed in more diverse vocabulary and ideas. More flexible and willing to try different approaches.
+
+**Bottom line:** Lower settings give you consistent, focused answers. Higher settings make the AI more creative and varied in its responses.
